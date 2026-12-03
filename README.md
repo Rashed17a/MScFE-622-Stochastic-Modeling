@@ -8,7 +8,9 @@
 
 ## 📘 Course Overview
 
-This repository contains all Group Work Projects (GWPs) for the **MScFE 622: Stochastic Modeling** course at WorldQuant University. The course covers the mathematical foundations and computational methods for modeling stochastic processes in finance, including option pricing, time series regime detection, and risk-aware sequential portfolio optimization.
+This repository contains all Group Work Projects (GWPs) for the **MScFE 622: Stochastic Modeling** course at WorldQuant University. The course covers stochastic models in finance: calibrating option-pricing models to market data, regime-switching time-series models, and reinforcement-learning methods for portfolio selection and trading.
+
+> **Note:** The written report for Project 1 is not included — it is no longer available on the WQU platform.
 
 ---
 
@@ -19,17 +21,21 @@ MScFE-622-Stochastic-Modeling/
 │
 ├── Project_1/
 │   ├── SM_GWP1.ipynb
-│   ├── MScFE_622_Stochastic_Modeling_Set_A_GWP1.pdf
+│   ├── MScFE_622_Stochastic_Modeling_GWP1_Assignment.pdf
 │   └── README.md
 │
 ├── Project_2/
 │   ├── SM_GWP2.ipynb
-│   ├── MScFE_622_Stochastic_Modeling_Set_A_GWP2.pdf
+│   ├── MScFE622_Stochastic_Modeling_GWP2_Report.pdf
+│   ├── MScFE_622_Stochastic_Modeling_GWP2_Assignment.pdf
 │   └── README.md
 │
 ├── Project_3/
 │   ├── SM_GWP3.ipynb
-│   ├── MScFE_622_Stochastic_Modeling_Set_A_GWP3.pdf
+│   ├── MScFE622_Stochastic_Modeling_GWP3_Report.pdf
+│   ├── MScFE_622_Stochastic_Modeling_GWP3_Assignment.pdf
+│   ├── stocks_sep_oct_2008-2.csv
+│   ├── stocks_data_2025.csv
 │   └── README.md
 │
 └── README.md
@@ -39,51 +45,48 @@ MScFE-622-Stochastic-Modeling/
 
 ## 📂 Projects
 
-### [Project 1 — Black-Scholes Option Pricing & Implied Volatility](./Project_1/)
+### [Project 1 — Model Calibration & Asian Option Pricing](./Project_1/)
 
-**Topic:** Black-Scholes model for pricing European options and computing implied volatility from market data.
+**Topic:** Calibrating option-pricing models to market data for SM Energy and pricing an OTC Asian option.
 
 **Key Topics:**
-- Black-Scholes option pricing formula
-- Implied volatility calibration from market prices
-- Option Greeks: Delta, Gamma, Vega, Theta
-- Volatility surface construction
-- Numerical root-finding methods (Newton-Raphson, Bisection)
+- Heston model calibration (Carr-Madan FFT)
+- Calibration to calls and puts
+- Monte Carlo pricing of an Asian call option
+- Choice of maturity and model comparison
 
 ---
 
-### [Project 2 — Time Series Analysis & Regime Detection](./Project_2/)
+### [Project 2 — Regime-Switching Time-Series Models](./Project_2/)
 
-**Topic:** Analysis of financial time series for market regime shifts using adaptive modeling techniques.
+**Topic:** Detecting and modelling regime changes from 2019 to 2022, through the COVID-19 period.
 
 **Key Topics:**
-- Financial time series data collection (FRED API)
-- S&P 500 and Treasury yield analysis
-- Market regime shift detection
-- Hidden Markov Models (HMM) for regime identification
-- Adaptive finance models for regime-dependent portfolio management
+- Financial time series from several asset classes
+- Visualising regime changes
+- Regime-switching model for the 10-year U.S. Treasury yield
+- Interpretation for asset and risk management
 
 ---
 
-### [Project 3 — Risk-Aware Portfolio Selection (Multi-Armed Bandit)](./Project_3/)
+### [Project 3 — Risk-Aware Multi-Armed Bandit Portfolio Selection](./Project_3/)
 
-**Topic:** Sequential portfolio optimization using a risk-aware Multi-Armed Bandit framework with CVaR.
+**Topic:** Applying reinforcement learning to stock selection, following Huo (2017).
 
 **Key Topics:**
-- Multi-Armed Bandit (MAB) framework for portfolio selection
-- UCB1 policy for exploration-exploitation tradeoff
-- Conditional Value-at-Risk (CVaR) for risk quantification
-- Convex optimization for risk-minimizing portfolios
-- Comparison of UCB1, CVaR, and combined portfolio strategies
+- Portfolio selection as a multi-armed bandit problem
+- Upper Confidence Bound (UCB) algorithm
+- Epsilon-greedy algorithm
+- Comparison with an equal-weighted portfolio on 2008 and recent data
 
 ---
 
 ## 🛠️ Technologies Used
 
-- **Python** (NumPy, SciPy, Matplotlib, Pandas)
-- **Google Colab** — Interactive notebooks for all computations
-- **Stochastic Calculus** — Brownian motion and Itô calculus
-- **Financial Mathematics** — Derivative pricing and portfolio theory
+- **Python** (NumPy, pandas, SciPy, statsmodels, Matplotlib, seaborn)
+- **ruptures** — change-point / regime detection
+- **fredapi** — macroeconomic data
+- **Jupyter / Google Colab** — interactive notebooks
 
 ---
 
